@@ -5,7 +5,7 @@ role: Co-Founder & CPO @ Metix AI
 now: Building HR tools and AI agents for hiring, at Metix AI and in the open
 email: hi@genedai.me
 zh: https://genedai.md/zh/
-updated: 2026-11-29
+updated: 2026-12-01
 ---
 
 # Gene Dai
@@ -61,11 +61,11 @@ Start here:
 Latest:
 
 <!-- writing:start -->
+- 2026-12-01 [Gerard Williams's WarpCore Still Has to Meet the Workload](https://genedai.me/2026/12/01/gerard-williams-warpcore-workload-test/)
+- 2026-12-01 [AWS and Nvidia's Robotics Fellowship Faces the Pilot-to-Fleet Gap](https://genedai.me/2026/12/01/robotics-fellowship-pilot-to-fleet-gap/)
+- 2026-11-30 [Anthropic's Customer Interviews Show the Upkeep Behind AI-Built Apps](https://genedai.me/2026/11/30/anthropic-ai-built-office-app-upkeep/)
+- 2026-11-30 [Yejin Choi's Noeri Ran Eight Benchmarks. Customers Still Need a Test.](https://genedai.me/2026/11/30/yejin-choi-noeri-eight-benchmarks/)
 - 2026-11-28 [Andrew Gounardes and the Missing Study in New York's AI Toy Ban](https://genedai.me/2026/11/28/andrew-gounardes-ai-toy-ban-study-gap/)
-- 2026-11-28 [Europe Puts AI Skills on a 2027 Reform Agenda While Training Lags](https://genedai.me/2026/11/28/eu-ai-skills-training-gap-2027-reform/)
-- 2026-11-27 [Dan Shipper's $17.5 Million Test of a Media-Software Subscription](https://genedai.me/2026/11/27/dan-shipper-every-media-software-subscription/)
-- 2026-11-27 [ZipRecruiter's AI Hiring Plans Meet a Pay-Raise Retreat](https://genedai.me/2026/11/27/ziprecruiter-ai-hiring-plans-pay-raises-2027/)
-- 2026-11-26 [bp's 3,000-Person Finance Transfer Puts AI Savings on a New Payroll](https://genedai.me/2026/11/26/bp-wipro-finance-worker-transfer/)
 <!-- writing:end -->
 
 Read on:
