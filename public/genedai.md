@@ -5,7 +5,7 @@ role: Co-Founder & CPO @ Metix AI
 now: Building HR tools and AI agents for hiring, at Metix AI and in the open
 email: hi@genedai.me
 zh: https://genedai.md/zh/
-updated: 2026-12-03
+updated: 2026-12-04
 ---
 
 # Gene Dai
@@ -61,11 +61,11 @@ Start here:
 Latest:
 
 <!-- writing:start -->
+- 2026-12-03 [Accenture and Jio Put $480 Million Behind an AI Operating Company](https://genedai.me/2026/12/03/accenture-jio-480m-ai-operating-company/)
+- 2026-12-03 [Assaf Elovic's Agent-Ready Score Has to Finish the Job](https://genedai.me/2026/12/03/assaf-elovic-ora-agent-ready-completion-test/)
 - 2026-12-02 [Abhishek Upperwal Opens EKA-1 Before the First Customer Signs](https://genedai.me/2026/12/02/abhishek-upperwal-eka-one-first-customer/)
 - 2026-12-02 [PTC Gives Field Service AI the Work Order, While Technicians Keep the Wrench](https://genedai.me/2026/12/02/ptc-field-service-ai-work-order-technicians/)
 - 2026-12-01 [Gerard Williams's WarpCore Still Has to Meet the Workload](https://genedai.me/2026/12/01/gerard-williams-warpcore-workload-test/)
-- 2026-12-01 [AWS and Nvidia's Robotics Fellowship Faces the Pilot-to-Fleet Gap](https://genedai.me/2026/12/01/robotics-fellowship-pilot-to-fleet-gap/)
-- 2026-11-30 [Anthropic's Customer Interviews Show the Upkeep Behind AI-Built Apps](https://genedai.me/2026/11/30/anthropic-ai-built-office-app-upkeep/)
 <!-- writing:end -->
 
 Read on:
