@@ -5,7 +5,7 @@ role: Co-Founder & CPO @ Metix AI
 now: Building HR tools and AI agents for hiring, at Metix AI and in the open
 email: hi@genedai.me
 zh: https://genedai.md/zh/
-updated: 2026-12-04
+updated: 2026-12-05
 ---
 
 # Gene Dai
@@ -61,11 +61,11 @@ Start here:
 Latest:
 
 <!-- writing:start -->
+- 2026-12-05 [AWS Quick Docs Gives Agents a Cursor and Managers a Review Bill](https://genedai.me/2026/12/05/aws-quick-docs-agent-review-bill/)
+- 2026-12-04 [OpenAI's Pay Analyst and xAI's Six-Month AI Tutor](https://genedai.me/2026/12/04/ai-company-noncoding-jobs-pay-split/)
+- 2026-12-04 [Scott Wu Moves Devin Into the Engineering Manager's Queue](https://genedai.me/2026/12/04/scott-wu-devin-bots-manager-queue/)
 - 2026-12-03 [Accenture and Jio Put $480 Million Behind an AI Operating Company](https://genedai.me/2026/12/03/accenture-jio-480m-ai-operating-company/)
 - 2026-12-03 [Assaf Elovic's Agent-Ready Score Has to Finish the Job](https://genedai.me/2026/12/03/assaf-elovic-ora-agent-ready-completion-test/)
-- 2026-12-02 [Abhishek Upperwal Opens EKA-1 Before the First Customer Signs](https://genedai.me/2026/12/02/abhishek-upperwal-eka-one-first-customer/)
-- 2026-12-02 [PTC Gives Field Service AI the Work Order, While Technicians Keep the Wrench](https://genedai.me/2026/12/02/ptc-field-service-ai-work-order-technicians/)
-- 2026-12-01 [Gerard Williams's WarpCore Still Has to Meet the Workload](https://genedai.me/2026/12/01/gerard-williams-warpcore-workload-test/)
 <!-- writing:end -->
 
 Read on:
