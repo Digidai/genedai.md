@@ -37,11 +37,11 @@ Product viewpoint, in his words: "Conversation is an interaction model with stro
 ## Latest writing
 
 <!-- writing:start -->
+- [Carlo Pagano's Math Claim Now Has Public Lean Code](https://genedai.me/2026/12/12/carlo-pagano-gemini-math-public-check/): 2026-12-12
 - [At AnewHealth, AI Clears the Calendar and Sorts the Applicant Pile](https://genedai.me/2026/12/06/anewhealth-ai-recruiting-calendar-candidate-grades/): 2026-12-06
 - [AWS Quick Docs Gives Agents a Cursor and Managers a Review Bill](https://genedai.me/2026/12/05/aws-quick-docs-agent-review-bill/): 2026-12-05
 - [Bernie Sanders's AI Pause Starts Before Its Regulator Exists](https://genedai.me/2026/12/05/bernie-sanders-ai-pause-regulator-clock/): 2026-12-05
 - [OpenAI's Pay Analyst and xAI's Six-Month AI Tutor](https://genedai.me/2026/12/04/ai-company-noncoding-jobs-pay-split/): 2026-12-04
-- [Scott Wu Moves Devin Into the Engineering Manager's Queue](https://genedai.me/2026/12/04/scott-wu-devin-bots-manager-queue/): 2026-12-04
 <!-- writing:end -->
 
 ## Career
