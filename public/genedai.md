@@ -5,7 +5,7 @@ role: Co-Founder & CPO @ Metix AI
 now: Building HR tools and AI agents for hiring, at Metix AI and in the open
 email: hi@genedai.me
 zh: https://genedai.md/zh/
-updated: 2026-12-12
+updated: 2026-12-13
 ---
 
 # Gene Dai
@@ -61,11 +61,11 @@ Start here:
 Latest:
 
 <!-- writing:start -->
+- 2026-12-13 [AI-Exposed Jobs Advertise Training in Just 4% of Postings](https://genedai.me/2026/12/13/ai-exposed-jobs-training-offer-gap/)
+- 2026-12-13 [Brendan Falk Makes the Business Ledger an AI-Built App](https://genedai.me/2026/12/13/brendan-falk-hercules-business-ledger-test/)
 - 2026-12-12 [Carlo Pagano's Math Claim Now Has Public Lean Code](https://genedai.me/2026/12/12/carlo-pagano-gemini-math-public-check/)
 - 2026-12-06 [At AnewHealth, AI Clears the Calendar and Sorts the Applicant Pile](https://genedai.me/2026/12/06/anewhealth-ai-recruiting-calendar-candidate-grades/)
 - 2026-12-05 [AWS Quick Docs Gives Agents a Cursor and Managers a Review Bill](https://genedai.me/2026/12/05/aws-quick-docs-agent-review-bill/)
-- 2026-12-05 [Bernie Sanders's AI Pause Starts Before Its Regulator Exists](https://genedai.me/2026/12/05/bernie-sanders-ai-pause-regulator-clock/)
-- 2026-12-04 [OpenAI's Pay Analyst and xAI's Six-Month AI Tutor](https://genedai.me/2026/12/04/ai-company-noncoding-jobs-pay-split/)
 <!-- writing:end -->
 
 Read on:
