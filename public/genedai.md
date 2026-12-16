@@ -5,7 +5,7 @@ role: Co-Founder & CPO @ Metix AI
 now: Building HR tools and AI agents for hiring, at Metix AI and in the open
 email: hi@genedai.me
 zh: https://genedai.md/zh/
-updated: 2026-12-15
+updated: 2026-12-16
 ---
 
 # Gene Dai
@@ -61,11 +61,11 @@ Start here:
 Latest:
 
 <!-- writing:start -->
+- 2026-12-16 [Eric Ho Sells a Way to Inspect AI From Inside the Lab](https://genedai.me/2026/12/16/eric-ho-goodfire-inside-model-audit/)
+- 2026-12-16 [OpenAI Counts an Eightfold Agent Gap; Asana Counts a $12,000 Migration](https://genedai.me/2026/12/16/openai-enterprise-agent-usage-work-saved/)
 - 2026-12-15 [Legion and TCS Put AI Scheduling Up Against the 14-Day Clock](https://genedai.me/2026/12/15/legion-tcs-ai-scheduling-fair-workweek-test/)
 - 2026-12-15 [Mathilde Collin's Child Safety Score Stops at the Model](https://genedai.me/2026/12/15/mathilde-collin-kora-child-safety-model-test/)
 - 2026-12-14 [Bruce Schneier Wants Defenders Back Inside AI Cryptography Research](https://genedai.me/2026/12/14/bruce-schneier-ai-cryptography-research-access/)
-- 2026-12-14 [Google's Gemini Minis Join Team Docs Before Vault Can Hold Their Task History](https://genedai.me/2026/12/14/google-gemini-minis-team-account-beta-records/)
-- 2026-12-13 [AI-Exposed Jobs Advertise Training in Just 4% of Postings](https://genedai.me/2026/12/13/ai-exposed-jobs-training-offer-gap/)
 <!-- writing:end -->
 
 Read on:
