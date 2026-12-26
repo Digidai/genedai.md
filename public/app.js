@@ -144,6 +144,15 @@
       keywords: text(el.closest('li')),
       run: () => { el.scrollIntoView({ block: 'center' }); el.focus({ preventScroll: true }); el.click(); },
     })),
+    // Research pages and latest articles; the hint is the row's label or date. Their long titles
+    // would match almost any loose query, so they match only text they contain (exact).
+    ...[...d.querySelectorAll('#writing .posts a')].map((a) => ({
+      label: t(`Read ${text(a)}`, `阅读 ${text(a)}`),
+      hint: text(a.closest('li').querySelector('.meta')),
+      keywords: `${text(a.closest('li').querySelector('.pick-desc'))} writing article post blog 文章`,
+      exact: true,
+      run: () => open(a.href),
+    })),
     ...[...d.querySelectorAll('.connect-links a')].map((a) => ({
       label: t(`Open ${text(a)}`, `打开 ${text(a)}`), hint: new URL(a.href).hostname, run: () => open(a.href),
     })),
@@ -187,6 +196,7 @@
   // fuzzy match), or the whole query appears in its hint or keywords.
   const squash = (s) => s.toLowerCase().replace(/\s+/g, '');
   const matches = (q, c) => {
+    if (c.exact) return squash(`${c.label} ${c.hint} ${c.keywords}`).includes(q);
     let i = 0;
     for (const ch of squash(c.label)) if (ch === q[i]) i++;
     return i === q.length || squash(`${c.hint} ${c.keywords ?? ''}`).includes(q);
@@ -197,9 +207,9 @@
   function render() {
     const q = input.value.trim().toLowerCase().replace(/\s+/g, '');
     shown = commands.filter((c) => !q || matches(q, c));
-    // Commands whose name contains the query come first.
-    const inName = (c) => c.label.toLowerCase().replace(/\s+/g, '').includes(q);
-    if (q) shown.sort((a, b) => inName(b) - inName(a));
+    // Commands whose name contains the query come first, then those whose hint does.
+    const rank = (c) => (squash(c.label).includes(q) ? 2 : squash(c.hint).includes(q) ? 1 : 0);
+    if (q) shown.sort((a, b) => rank(b) - rank(a));
     active = Math.min(active, Math.max(shown.length - 1, 0));
     list.innerHTML = shown.length
       ? shown.map((c, i) => `<li id="cmd-${i}" role="option" aria-selected="${i === active}"><span>${esc(c.label)}</span><span class="hint">${esc(c.hint)}</span></li>`).join('')
@@ -251,7 +261,7 @@
   let cardsLoad = null;
   const setCards = (s) => { root.dataset.cards = s; };
   setCards('idle');
-  const loadCards = () => (cardsLoad ||= (setCards('loading'), import('/cards.js?v=e86f3726ca').then(
+  const loadCards = () => (cardsLoad ||= (setCards('loading'), import('/cards.js?v=af9a67f6d8').then(
     (m) => { setCards('ready'); return m; },
     (err) => { setCards('failed'); console.warn('Hover cards unavailable:', err); return null; })));
   const wake = (e) => {

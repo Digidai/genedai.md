@@ -65,10 +65,10 @@ const TEXT = [
 
   // ── About
   ['<h2 class="md-h2">About</h2>', '<h2 class="md-h2">简介</h2>'],
-  ['<p>Gene Dai is a product builder and Co-Founder &amp; CPO of Metix AI, which reached <a href="https://www.producthunt.com/products/openjobs-ai" target="_blank" rel="noopener">#1 on Product Hunt</a>. He previously held senior product leadership roles at BOSS Zhipin (BZ/2076.HK), China\'s leading mobile recruiting platform, Liepin (6100.HK), Zuoyebang, and Zhidemai Tech (300785.SZ), spanning recruiting, education, and <span class="nowrap">e-commerce</span>. He writes on AI and HRTech across Medium, Substack, and his personal blog, and maintains 160+ open-source repositories on GitHub.</p>', '<p>戴金乘（Gene Dai），产品人，AI 招聘平台 Metix AI 联合创始人兼首席产品官，Metix AI 曾获 <a href="https://www.producthunt.com/products/openjobs-ai" target="_blank" rel="noopener">Product Hunt 当日第一</a>。此前在 BOSS直聘（BZ/2076.HK，中国领先的移动招聘平台）、猎聘（6100.HK）、作业帮和值得买科技（300785.SZ）担任产品负责人，覆盖招聘、教育和电商。他在 Medium、Substack 和个人博客上写 AI 与 HRTech，并在 GitHub 维护 160 多个开源项目。</p>'],
+  ['<p>Gene Dai is a product builder and <span class="nowrap">Co-Founder</span> &amp; CPO of Metix AI, which reached <a href="https://www.producthunt.com/products/openjobs-ai" target="_blank" rel="noopener">#1 on Product Hunt</a>. He previously held senior product leadership roles at BOSS Zhipin (BZ/2076.HK), China\'s leading mobile recruiting platform, Liepin (6100.HK), Zuoyebang, and Zhidemai Tech (300785.SZ), spanning recruiting, education, and <span class="nowrap">e-commerce</span>. He writes on AI and HRTech across Medium, Substack, and his personal blog, and maintains 160+ open-source repositories on GitHub.</p>', '<p>戴金乘（Gene Dai），产品人，AI 招聘平台 Metix AI 联合创始人兼首席产品官，Metix AI 曾获 <a href="https://www.producthunt.com/products/openjobs-ai" target="_blank" rel="noopener">Product Hunt 当日第一</a>。此前在 BOSS直聘（BZ/2076.HK，中国领先的移动招聘平台）、猎聘（6100.HK）、作业帮和值得买科技（300785.SZ）担任产品负责人，覆盖招聘、教育和电商。他在 Medium、Substack 和个人博客上写 AI 与 HRTech，并在 GitHub 维护 160 多个开源项目。</p>'],
   ['<figcaption>How I think about products</figcaption>', '<figcaption>我怎么看产品</figcaption>'],
   ['<blockquote><p>Conversation is an interaction model with stronger feedback than anything before it. So when the work is getting a task done efficiently, two things become critical: the purpose, and the experience of the flow toward the goal.</p></blockquote>', '<blockquote><p>对话是前所未有的强反馈的交互模式，而在完成任务、追求效率的过程中，目的和目标流程体验就变得极其重要。</p></blockquote>'],
-  ['<li><span class="title">AI Hiring</span> <span class="desc">— Building Metix: define a role and meet interview-ready candidates within 24 hours.</span></li>', '<li><span class="title">AI 招聘</span> <span class="desc">— 打造 Metix：定义岗位，24 小时内见到可以面试的候选人。</span></li>'],
+  ['<li><span class="title">AI Hiring</span> <span class="desc">— Building Metix: define a role and meet <span class="nowrap">interview-ready</span> candidates within 24 hours.</span></li>', '<li><span class="title">AI 招聘</span> <span class="desc">— 打造 Metix：定义岗位，24 小时内见到可以面试的候选人。</span></li>'],
   ['<li><span class="title">Growth &amp; Platforms</span> <span class="desc">— User growth, community, and platform products for consumer apps in recruiting, education, and <span class="nowrap">e-commerce</span>.</span></li>', '<li><span class="title">增长与平台</span> <span class="desc">— 招聘、教育和电商类消费级应用的用户增长、社区和平台产品。</span></li>'],
   ['<li><span class="title">Domain Expertise</span> <span class="desc">— Built products for all three sides of hiring (candidates, employers, and headhunters) at Kanzhun, BOSS Zhipin, and Liepin.</span></li>', '<li><span class="title">行业积累</span> <span class="desc">— 在看准、BOSS直聘和猎聘做过招聘三端（求职者、企业、猎头）的产品。</span></li>'],
   ['<li><span class="title">Builder &amp; Writer</span> <span class="desc">— Writing on AI, HRTech, and the people shaping the industry.</span></li>', '<li><span class="title">构建与写作</span> <span class="desc">— 写 AI、HRTech，以及塑造这个行业的人。</span></li>'],
@@ -105,13 +105,13 @@ const TEXT = [
   ['<h2 class="md-h2">Projects</h2>', '<h2 class="md-h2">项目</h2>'],
   ['<p>Products, tools, and resources — mostly at the intersection of AI and hiring.</p>', '<p>产品、工具和资料，大多和 AI 与招聘有关。</p>'],
   ['<span class="hint-hover">Hover a project for a quick look; click to visit.</span><span class="hint-tap">Tap a project for a quick look; tap again to visit.</span>', '<span class="hint-hover">鼠标悬停预览，点击打开。</span><span class="hint-tap">点一下快速预览，再点一下访问。</span>'],
-  ['AI hiring platform. Define the role and meet interview-ready candidates: Metix AI reports 95% of roles get a first interview scheduled within 24 hours. <span class="activity">in production · since 2025</span>', 'AI 招聘平台。定义岗位，就能见到可以面试的候选人：据 Metix AI 统计，95% 的岗位在 24 小时内约上第一场面试。<span class="activity">已上线 · 2025 年起</span>'],
+  ['AI hiring platform. Define the role and meet <span class="nowrap">interview-ready</span> candidates: Metix AI reports 95% of roles get a first interview scheduled within 24 hours. <span class="activity">in production · since 2025</span>', 'AI 招聘平台。定义岗位，就能见到可以面试的候选人：据 Metix AI 统计，95% 的岗位在 24 小时内约上第一场面试。<span class="activity">已上线 · 2025 年起</span>'],
   ['<span class="link-tag">AI Hiring</span>', '<span class="link-tag">AI 招聘</span>'],
   ['A shared workspace where product teams hand tasks to AI agents, review the results, and approve decisions. <span class="activity">private beta</span>', '产品团队的协作空间：把任务交给 AI 智能体，审阅结果，审批决策。<span class="activity">内测中</span>'],
   ['<span class="link-tag">AI Agents</span>', '<span class="link-tag">AI 智能体</span>'],
   ['Startup research on products, funding, and investors. 400+ company profiles across AI agents, developer tools, healthcare, and more. <span class="activity">live · weekly digest</span>', '创业公司研究：产品、融资和投资人。收录 400 多家公司，覆盖 AI 智能体、开发者工具、医疗健康等领域。<span class="activity">运营中 · 每周简报</span>'],
   ['<span class="link-tag">Research</span>', '<span class="link-tag">研究</span>'],
-  ['249 HR AI products, from 1990s applicant-tracking systems to today’s AI agents, with analysis pages and evaluation checklists. ', '收录 249 款 HR AI 产品，从 1990 年代的招聘管理系统到今天的 AI 智能体，附分析页面和评估清单。'],
+  ['249 HR AI products, from 1990s <span class="nowrap">applicant-tracking</span> systems to today’s AI agents, with analysis pages and evaluation checklists. ', '收录 249 款 HR AI 产品，从 1990 年代的招聘管理系统到今天的 AI 智能体，附分析页面和评估清单。'],
   ['<span class="link-tag">Directory</span>', '<span class="link-tag">目录</span>'],
   ['Turns any web page into clean text that AI tools can read. Free, with an API for developers. ', '把任何网页转成 AI 工具能读的干净文本。免费，并为开发者提供 API。'],
   ['<span class="link-tag">Dev Tool</span>', '<span class="link-tag">开发工具</span>'],
@@ -134,7 +134,7 @@ const TEXT = [
   // ── Connect
   ['<h2 class="md-h2">Connect</h2>', '<h2 class="md-h2">联系</h2>'],
   ['<li><span class="title">Need a CV?</span> <span class="desc">— <a href="/gene-dai-cv.pdf" download="Gene-Dai-CV.pdf">Download a one-page CV (PDF)</a>.</span></li>', '<li><span class="title">需要简历？</span> <span class="desc">— <a href="/gene-dai-cv-zh.pdf" download="Gene-Dai-CV-zh.pdf">下载中文简历（PDF，一页）</a>，也有<a href="/gene-dai-cv.pdf" download="Gene-Dai-CV.pdf" hreflang="en">英文版</a>。</span></li>'],
-  ['<li><span class="title">Hiring?</span> <span class="desc">— Try <a href="https://metix.ai" target="_blank" rel="noopener">Metix AI</a>: define the role and meet interview-ready candidates.</span></li>', '<li><span class="title">在招人？</span> <span class="desc">— 试试 <a href="https://metix.ai" target="_blank" rel="noopener">Metix AI</a>：定义岗位，见到可以面试的候选人。</span></li>'],
+  ['<li><span class="title">Hiring?</span> <span class="desc">— Try <a href="https://metix.ai" target="_blank" rel="noopener">Metix AI</a>: define the role and meet <span class="nowrap">interview-ready</span> candidates.</span></li>', '<li><span class="title">在招人？</span> <span class="desc">— 试试 <a href="https://metix.ai" target="_blank" rel="noopener">Metix AI</a>：定义岗位，见到可以面试的候选人。</span></li>'],
   ['<li><span class="title">Building or backing HR tech?</span> <span class="desc">— Email <!--email_off--><a href="mailto:hi@genedai.me">hi@genedai.me</a><!--/email_off-->. Founders, operators, and investors in AI hiring are welcome.</span></li>', '<li><span class="title">在做或在投 HR 科技？</span> <span class="desc">— 发邮件到 <!--email_off--><a href="mailto:hi@genedai.me">hi@genedai.me</a><!--/email_off-->。欢迎 AI 招聘领域的创业者、从业者和投资人。</span></li>'],
   ['<li><span class="title">Researching AI and work?</span> <span class="desc">— Start with the <a href="https://genedai.me/research/" target="_blank" rel="noopener">research pages</a> on genedai.me.</span></li>', '<li><span class="title">在研究 AI 与工作？</span> <span class="desc">— 可以从 genedai.me 的<a href="https://genedai.me/research/" target="_blank" rel="noopener">研究页面</a>开始。</span></li>'],
   ['rel="me noopener">Blog</a>', 'rel="me noopener">博客</a>'],
@@ -161,6 +161,9 @@ const ZH_CSS = `
     .print-short { white-space: nowrap; }
     /* Short Chinese links such as 英文版 stay whole. */
     .desc a { white-space: nowrap; }
+    /* The Chinese CV prints on A4, the paper its readers use. A4 is 6 mm narrower than Letter,
+       so narrower side margins keep the text column, and its line breaks, the same. */
+    @page { size: A4; margin: 11mm; }
   </style>`;
 
 // Dates: the hero spells them out; list dates (monospace) and project activity stay compact.

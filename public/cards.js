@@ -177,7 +177,19 @@ function place() {
   // the card docks to its right edge, so the names below stay visible and the pointer can move down them.
   if (anchor !== current && r.width >= w + 200) left = r.right - w;
   let top = r.bottom + gap;
-  if (top + h > vh - 8 && r.top - gap - h > 8) top = r.top - gap - h;
+  if (top + h > vh - 8) {
+    const above = r.top - gap - h;
+    if (above > 8) top = above;
+    // A short window has room neither below nor above, and a mouse reader's page can't be scrolled
+    // under the pointer (open() scrolls for touch). The card stays whole instead: beside a Journey
+    // name where there is room, otherwise moved over the trigger by the few pixels it lacks.
+    else if (finePointer.matches) {
+      const beside = anchor === current && a.right + gap + w <= vw - 8;
+      if (beside) left = a.right + gap;
+      top = beside ? r.top + r.height / 2 - h / 2 : vh - 8 - top - h > above - 8 ? top : above;
+      top = Math.min(top, vh - 8 - h);
+    }
+  }
   card.style.left = left + 'px';
   card.style.top = Math.max(8, top) + 'px';
 }

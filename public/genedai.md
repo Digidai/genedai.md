@@ -14,13 +14,13 @@ I build hiring products. I led products for candidates, employers, and headhunte
 
 ## About
 
-Gene Dai is a product builder and Co-Founder & CPO of Metix AI, an AI-native hiring platform that reached [#1 on Product Hunt](https://www.producthunt.com/products/openjobs-ai). He previously held senior product leadership roles at BOSS Zhipin (BZ/2076.HK), China's leading mobile recruiting platform, Liepin (6100.HK), Zuoyebang, and Zhidemai Tech (300785.SZ), spanning recruiting, education, and e-commerce. He writes on AI and HRTech across Medium, Substack, and his personal blog, and maintains 160+ open-source repositories on GitHub.
+Gene Dai is a product builder and Co-Founder & CPO of Metix AI, which reached [#1 on Product Hunt](https://www.producthunt.com/products/openjobs-ai). He previously held senior product leadership roles at BOSS Zhipin (BZ/2076.HK), China's leading mobile recruiting platform, Liepin (6100.HK), Zuoyebang, and Zhidemai Tech (300785.SZ), spanning recruiting, education, and e-commerce. He writes on AI and HRTech across Medium, Substack, and his personal blog, and maintains 160+ open-source repositories on GitHub.
 
 **How I think about products**
 
 > Conversation is an interaction model with stronger feedback than anything before it. So when the work is getting a task done efficiently, two things become critical: the purpose, and the experience of the flow toward the goal.
 
-- **AI Hiring**: Building Metix, an AI-native hiring platform: define a role and meet interview-ready candidates within 24 hours.
+- **AI Hiring**: Building Metix: define a role and meet interview-ready candidates within 24 hours.
 - **Growth & Platforms**: User growth, community, and platform products for consumer apps in recruiting, education, and e-commerce.
 - **Domain Expertise**: Built products for all three sides of hiring (candidates, employers, and headhunters) at Kanzhun, BOSS Zhipin, and Liepin.
 - **Builder & Writer**: Writing on AI, HRTech, and the people shaping the industry.
@@ -29,7 +29,7 @@ Gene Dai is a product builder and Co-Founder & CPO of Metix AI, an AI-native hir
 
 Over a decade building hiring, education, and e-commerce products.
 
-- **Co-Founder & CPO**, Metix AI: AI-native hiring platform (2025 – present)
+- **Co-Founder & CPO**, Metix AI: AI hiring platform (2025 – present)
 - **Head of Product Management**, Zuoyebang (2024 – 2025): China's largest K12 online education platform
 - **Head of Product**, Liepin (6100.HK) (2022 – 2024): Executive recruitment platform
 - **Product Director**, Zhidemai Tech (300785.SZ) (2021 – 2022): Consumer content & commerce platform
@@ -40,13 +40,13 @@ Over a decade building hiring, education, and e-commerce products.
 
 ## Projects
 
-- [Metix](https://metix.ai): AI-native hiring platform. Define the role and meet interview-ready candidates: Metix AI reports 95% of roles get a first interview scheduled within 24 hours.
-- [Raltic](https://raltic.com): Agent workflow rooms for product teams. Brief a cloud or local agent, inspect the proof, approve the decision, keep the outcome searchable. Private beta.
+- [Metix](https://metix.ai): AI hiring platform. Define the role and meet interview-ready candidates: Metix AI reports 95% of roles get a first interview scheduled within 24 hours.
+- [Raltic](https://raltic.com): A shared workspace where product teams hand tasks to AI agents, review the results, and approve decisions. Private beta.
 - [VentureDex](https://venturedex.co): Startup research on products, funding, and investors. 400+ company profiles across AI agents, developer tools, healthcare, and more.
-- [HireAI Directory](https://hireai.genedai.me): 249 HR AI products, from 1990s ATS to 2024+ agentic platforms, with analysis pages and evaluation checklists.
-- [Website2Markdown](https://mdget.dev): URL-to-Markdown converter on Cloudflare Workers. 16 platform adapters, 5-layer fallback, plus streaming, batch, extract, and deep-crawl APIs.
+- [HireAI Directory](https://hireai.genedai.me): 249 HR AI products, from 1990s applicant-tracking systems to today’s AI agents, with analysis pages and evaluation checklists.
+- [Website2Markdown](https://mdget.dev): Turns any web page into clean text that AI tools can read. Free, with an API for developers.
 - [ModernCV](https://genedai.cv): Free AI resume builder with 28 templates and instant PDF export.
-- [Recruit Navigator](https://recruit.genedai.me): Recruitment and AI hiring tools map. 320 categories, 2,100+ resources. OSINT-framework-inspired.
+- [Recruit Navigator](https://recruit.genedai.me): A map of recruiting and AI hiring tools: 320 categories, 2,100+ resources.
 
 ## Writing
 
