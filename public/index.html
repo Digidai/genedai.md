@@ -217,7 +217,7 @@
   <!-- GEO: LLM discoverability -->
   <link rel="alternate" type="text/plain" href="/llms.txt" title="LLM-friendly content" />
   <link rel="alternate" type="text/markdown" href="/genedai.md" title="This page as Markdown" />
-  <script src="/app.js?v=1f801be208" defer></script>
+  <script src="/app.js?v=8e025a9ccf" defer></script>
 
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="/fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin />
@@ -338,6 +338,8 @@
     .hero-actions a:hover { color: var(--accent); }
     .hero-actions .act-primary { display: inline-flex; align-items: center; gap: 6px; padding: 9px 16px; border-radius: 8px; background: var(--accent); color: light-dark(#fff, #14120b); text-decoration: none; font-weight: 600; }
     .hero-actions .act-primary:hover { color: light-dark(#fff, #14120b); filter: brightness(1.08); }
+    /* On phones the three don't fit one row: the primary action takes its own, the two links share the next. */
+    @media (max-width: 430px) { .hero-actions .act-primary { flex: 1 0 100%; justify-content: center; padding: 11px 16px; } }
     .badge {
       display: inline-flex; align-items: center; gap: 6px;
       padding: 5px 12px; border-radius: 6px;
@@ -720,7 +722,7 @@
       <h1 class="md-h1">Gene Dai</h1>
       <!--email_off--><p class="print-contact">hi@genedai.me · genedai.md · linkedin.com/in/genedai</p><!--/email_off-->
       <p class="lead">I build hiring products. I led products for candidates, employers, and headhunters at <span class="ent" data-ent="bosszhipin" tabindex="0" role="button" aria-haspopup="dialog">BOSS Zhipin</span> and <span class="ent" data-ent="liepin" tabindex="0" role="button" aria-haspopup="dialog">Liepin</span>, and now co-found <a href="https://metix.ai" target="_blank" rel="noopener" data-ent="metix">Metix AI</a>, an <em>AI-native hiring platform</em>.</p>
-      <!--email_off--><p class="hero-actions"><a class="act-primary" href="https://metix.ai" target="_blank" rel="noopener">Hiring? Try Metix AI <span aria-hidden="true">↗</span></a><a href="mailto:hi@genedai.me">Email me</a><a href="/gene-dai-cv.pdf" download="Gene-Dai-CV.pdf">CV (PDF)</a></p><!--/email_off-->
+      <!--email_off--><p class="hero-actions"><a class="act-primary" href="https://metix.ai/?utm_source=genedai.md&amp;utm_medium=referral&amp;utm_campaign=hero" target="_blank" rel="noopener">Hiring? Try Metix AI <span aria-hidden="true">↗</span></a><a href="mailto:hi@genedai.me">Email me</a><a href="/gene-dai-cv.pdf" download="Gene-Dai-CV.pdf">CV (PDF)</a></p><!--/email_off-->
       <div class="hero-badges">
         <span class="badge-group"><span class="badge">User Growth</span>
         <span class="badge">Platform Products</span>
@@ -806,7 +808,7 @@
         </a>
         <a href="https://raltic.com" class="md-link" target="_blank" rel="noopener" data-ent="raltic">
           <span class="link-title">Raltic</span><span class="link-url">raltic.com</span>
-          <span class="link-desc">A shared workspace where product teams hand tasks to AI agents, review the results, and approve decisions. Private beta. <span class="activity" data-repo="Digidai/raltic">active · <time datetime="2026-09-13">Sep 2026</time></span></span>
+          <span class="link-desc">A shared workspace where product teams hand tasks to AI agents, review the results, and approve decisions. <span class="activity">private beta</span></span>
           <span class="link-tag">AI Agents</span>
         </a>
         <a href="https://venturedex.co" class="md-link" target="_blank" rel="noopener" data-ent="venturedex">
@@ -816,7 +818,7 @@
         </a>
         <a href="https://hireai.genedai.me" class="md-link" target="_blank" rel="noopener" data-ent="hireai">
           <span class="link-title">HireAI Directory</span><span class="link-url">hireai.genedai.me</span>
-          <span class="link-desc">249 HR AI products, from 1990s applicant-tracking systems to today’s AI agents, with analysis pages and evaluation checklists. <span class="activity" data-repo="Digidai/HireAI">active · <time datetime="2026-10-02">Oct 2026</time></span></span>
+          <span class="link-desc">249 HR AI products, from 1990s applicant-tracking systems to today’s AI agents, with analysis pages and evaluation checklists. <span class="activity" data-repo="Digidai/HireAI">updated · <time datetime="2026-10-02">Oct 2026</time></span></span>
           <span class="link-tag">Directory</span>
         </a>
         <a href="https://mdget.dev" class="md-link" target="_blank" rel="noopener" data-ent="website2markdown">
@@ -866,7 +868,7 @@
       <ul class="md-list asks">
         <li><span class="title">Need a CV?</span> <span class="desc">— <a href="/gene-dai-cv.pdf" download="Gene-Dai-CV.pdf">Download a one-page CV (PDF)</a>.</span></li>
         <li><span class="title">Hiring?</span> <span class="desc">— Try <a href="https://metix.ai" target="_blank" rel="noopener">Metix AI</a>: define the role and meet interview-ready candidates.</span></li>
-        <li><span class="title">Building or backing HR tech?</span> <span class="desc">— Email <a href="mailto:hi@genedai.me">hi@genedai.me</a>. Founders, operators, and investors in AI hiring are welcome.</span></li>
+        <li><span class="title">Building or backing HR tech?</span> <span class="desc">— Email <!--email_off--><a href="mailto:hi@genedai.me">hi@genedai.me</a><!--/email_off-->. Founders, operators, and investors in AI hiring are welcome.</span></li>
         <li><span class="title">Researching AI and work?</span> <span class="desc">— Start with the <a href="https://genedai.me/research/" target="_blank" rel="noopener">research pages</a> on genedai.me.</span></li>
       </ul>
       <div class="connect-links">

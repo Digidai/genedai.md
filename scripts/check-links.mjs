@@ -7,13 +7,14 @@ import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 
 const PUB = resolve(import.meta.dirname, '..', 'public');
-// These hosts reject unauthenticated or scripted requests (403/999), so a
-// failed check says nothing about the link. They are listed, not checked.
-const SKIP = new Set(['x.com', 'linkedin.com', 'www.linkedin.com', 'genedai.medium.com']);
+// These hosts reject unauthenticated or scripted requests (403/999, or a redirect to a
+// login page), so a failed check says nothing about the link. They are listed, not checked.
+const SKIP = new Set(['x.com', 'linkedin.com', 'www.linkedin.com', 'genedai.medium.com', 'www.xiaohongshu.com']);
 
 const sources = ['index.html', 'genedai.md', 'llms.txt'].map((f) => readFileSync(resolve(PUB, f), 'utf8'));
 const urls = [...new Set(sources.flatMap((s) =>
-  [...s.matchAll(/https?:\/\/[^\s"'<>)\]]+/g)].map((m) => m[0].replace(/[.,;:]+$/, ''))
+  // An href writes "&" as "&amp;"; check the URL a browser would request.
+  [...s.matchAll(/https?:\/\/[^\s"'<>)\]]+/g)].map((m) => m[0].replace(/[.,;:]+$/, '').replaceAll('&amp;', '&'))
 ))].filter((u) => {
   const host = new URL(u).hostname;
   // Same-site links, schema.org vocabulary, and asset hosts are not outbound pages.

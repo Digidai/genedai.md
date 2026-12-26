@@ -61,7 +61,7 @@ const TEXT = [
   ['<span class="badge">User Growth</span>', '<span class="badge">用户增长</span>'],
   ['<span class="badge">Platform Products</span>', '<span class="badge">平台产品</span>'],
   ['<span class="badge">AI Hiring</span>', '<span class="badge">AI 招聘</span>'],
-  ['<a class="act-primary" href="https://metix.ai" target="_blank" rel="noopener">Hiring? Try Metix AI <span aria-hidden="true">↗</span></a><a href="mailto:hi@genedai.me">Email me</a><a href="/gene-dai-cv.pdf" download="Gene-Dai-CV.pdf">CV (PDF)</a>', '<a class="act-primary" href="https://metix.ai" target="_blank" rel="noopener">在招人？试试 Metix AI <span aria-hidden="true">↗</span></a><a href="mailto:hi@genedai.me">发邮件</a><a href="/gene-dai-cv-zh.pdf" download="Gene-Dai-CV-zh.pdf">中文简历（PDF）</a>'],
+  ['<a class="act-primary" href="https://metix.ai/?utm_source=genedai.md&amp;utm_medium=referral&amp;utm_campaign=hero" target="_blank" rel="noopener">Hiring? Try Metix AI <span aria-hidden="true">↗</span></a><a href="mailto:hi@genedai.me">Email me</a><a href="/gene-dai-cv.pdf" download="Gene-Dai-CV.pdf">CV (PDF)</a>', '<a class="act-primary" href="https://metix.ai/?utm_source=genedai.md&amp;utm_medium=referral&amp;utm_campaign=hero-zh" target="_blank" rel="noopener">在招人？试试 Metix AI <span aria-hidden="true">↗</span></a><a href="mailto:hi@genedai.me">发邮件</a><a href="/gene-dai-cv-zh.pdf" download="Gene-Dai-CV-zh.pdf">中文简历（PDF）</a>'],
 
   // ── About
   ['<h2 class="md-h2">About</h2>', '<h2 class="md-h2">简介</h2>'],
@@ -107,7 +107,7 @@ const TEXT = [
   ['<span class="hint-hover">Hover a project for a quick look; click to visit.</span><span class="hint-tap">Tap a project for a quick look; tap again to visit.</span>', '<span class="hint-hover">鼠标悬停预览，点击打开。</span><span class="hint-tap">点一下快速预览，再点一下访问。</span>'],
   ['AI hiring platform. Define the role and meet interview-ready candidates: Metix AI reports 95% of roles get a first interview scheduled within 24 hours. <span class="activity">in production · since 2025</span>', 'AI 招聘平台。定义岗位，就能见到可以面试的候选人：据 Metix AI 统计，95% 的岗位在 24 小时内约上第一场面试。<span class="activity">已上线 · 2025 年起</span>'],
   ['<span class="link-tag">AI Hiring</span>', '<span class="link-tag">AI 招聘</span>'],
-  ['A shared workspace where product teams hand tasks to AI agents, review the results, and approve decisions. Private beta. ', '产品团队的协作空间：把任务交给 AI 智能体，审阅结果，审批决策。内测中。'],
+  ['A shared workspace where product teams hand tasks to AI agents, review the results, and approve decisions. <span class="activity">private beta</span>', '产品团队的协作空间：把任务交给 AI 智能体，审阅结果，审批决策。<span class="activity">内测中</span>'],
   ['<span class="link-tag">AI Agents</span>', '<span class="link-tag">AI 智能体</span>'],
   ['Startup research on products, funding, and investors. 400+ company profiles across AI agents, developer tools, healthcare, and more. <span class="activity">live · weekly digest</span>', '创业公司研究：产品、融资和投资人。收录 400 多家公司，覆盖 AI 智能体、开发者工具、医疗健康等领域。<span class="activity">运营中 · 每周简报</span>'],
   ['<span class="link-tag">Research</span>', '<span class="link-tag">研究</span>'],
@@ -135,7 +135,7 @@ const TEXT = [
   ['<h2 class="md-h2">Connect</h2>', '<h2 class="md-h2">联系</h2>'],
   ['<li><span class="title">Need a CV?</span> <span class="desc">— <a href="/gene-dai-cv.pdf" download="Gene-Dai-CV.pdf">Download a one-page CV (PDF)</a>.</span></li>', '<li><span class="title">需要简历？</span> <span class="desc">— <a href="/gene-dai-cv-zh.pdf" download="Gene-Dai-CV-zh.pdf">下载中文简历（PDF，一页）</a>，也有<a href="/gene-dai-cv.pdf" download="Gene-Dai-CV.pdf" hreflang="en">英文版</a>。</span></li>'],
   ['<li><span class="title">Hiring?</span> <span class="desc">— Try <a href="https://metix.ai" target="_blank" rel="noopener">Metix AI</a>: define the role and meet interview-ready candidates.</span></li>', '<li><span class="title">在招人？</span> <span class="desc">— 试试 <a href="https://metix.ai" target="_blank" rel="noopener">Metix AI</a>：定义岗位，见到可以面试的候选人。</span></li>'],
-  ['<li><span class="title">Building or backing HR tech?</span> <span class="desc">— Email <a href="mailto:hi@genedai.me">hi@genedai.me</a>. Founders, operators, and investors in AI hiring are welcome.</span></li>', '<li><span class="title">在做或在投 HR 科技？</span> <span class="desc">— 发邮件到 <a href="mailto:hi@genedai.me">hi@genedai.me</a>。欢迎 AI 招聘领域的创业者、从业者和投资人。</span></li>'],
+  ['<li><span class="title">Building or backing HR tech?</span> <span class="desc">— Email <!--email_off--><a href="mailto:hi@genedai.me">hi@genedai.me</a><!--/email_off-->. Founders, operators, and investors in AI hiring are welcome.</span></li>', '<li><span class="title">在做或在投 HR 科技？</span> <span class="desc">— 发邮件到 <!--email_off--><a href="mailto:hi@genedai.me">hi@genedai.me</a><!--/email_off-->。欢迎 AI 招聘领域的创业者、从业者和投资人。</span></li>'],
   ['<li><span class="title">Researching AI and work?</span> <span class="desc">— Start with the <a href="https://genedai.me/research/" target="_blank" rel="noopener">research pages</a> on genedai.me.</span></li>', '<li><span class="title">在研究 AI 与工作？</span> <span class="desc">— 可以从 genedai.me 的<a href="https://genedai.me/research/" target="_blank" rel="noopener">研究页面</a>开始。</span></li>'],
   ['rel="me noopener">Blog</a>', 'rel="me noopener">博客</a>'],
   // Chinese visitors get their own channels first.
@@ -166,7 +166,7 @@ const ZH_CSS = `
 // Dates: the hero spells them out; list dates (monospace) and project activity stay compact.
 const HERO_DATE = /(<time datetime="(\d{4})-(\d{2})-(\d{2})">)[^<]*(<\/time>)/g;
 const LIST_DATE = /(<time class="meta" datetime="(\d{4})-(\d{2})-(\d{2})">)[^<]*(<\/time>)/g;
-const ACTIVE = /active · (<time datetime="(\d{4})-(\d{2})-\d{2}">)[^<]*(<\/time>)/g;
+const ACTIVE = /(active|updated) · (<time datetime="(\d{4})-(\d{2})-\d{2}">)[^<]*(<\/time>)/g;
 
 // The latest-articles list is English-only, so the Chinese page leaves it (and its JSON-LD) out
 // and keeps the "Start here" picks plus the link to genedai.me.
@@ -186,7 +186,7 @@ export function buildZh(src) {
     if (!out.includes(en)) throw new Error(`build-zh: English text not found in index.html (update scripts/build-zh.mjs):\n  ${en.slice(0, 160)}`);
     out = out.split(en).join(zh);
   }
-  out = out.replace(ACTIVE, (_, open, y, m, close) => `活跃 · ${open}${y}.${m}${close}`);
+  out = out.replace(ACTIVE, (_, label, open, y, m, close) => `${label === 'active' ? '活跃' : '更新'} · ${open}${y}.${m}${close}`);
   out = out.replace(LIST_DATE, (_, open, y, m, d, close) => `${open}${y}.${m}.${d}${close}`);
   out = out.replace(CJK_SPACE, '$1$2');
   out = out.replace(HERO_DATE, (all, open, y, m, d, close) => all.includes('.') ? all : `${open}${y} 年 ${+m} 月 ${+d} 日${close}`);

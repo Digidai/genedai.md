@@ -132,7 +132,7 @@
   <!-- GEO: LLM discoverability -->
   <link rel="alternate" type="text/plain" href="/llms.txt" title="LLM-friendly content" />
   <link rel="alternate" type="text/markdown" href="/genedai.md" title="This page as Markdown" />
-  <script src="/app.js?v=1f801be208" defer></script>
+  <script src="/app.js?v=8e025a9ccf" defer></script>
 
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="/fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin />
@@ -253,6 +253,8 @@
     .hero-actions a:hover { color: var(--accent); }
     .hero-actions .act-primary { display: inline-flex; align-items: center; gap: 6px; padding: 9px 16px; border-radius: 8px; background: var(--accent); color: light-dark(#fff, #14120b); text-decoration: none; font-weight: 600; }
     .hero-actions .act-primary:hover { color: light-dark(#fff, #14120b); filter: brightness(1.08); }
+    /* On phones the three don't fit one row: the primary action takes its own, the two links share the next. */
+    @media (max-width: 430px) { .hero-actions .act-primary { flex: 1 0 100%; justify-content: center; padding: 11px 16px; } }
     .badge {
       display: inline-flex; align-items: center; gap: 6px;
       padding: 5px 12px; border-radius: 6px;
@@ -649,7 +651,7 @@
       <h1 class="md-h1">戴金乘 <span class="h1-en">Gene Dai</span></h1>
       <!--email_off--><p class="print-contact">hi@genedai.me · genedai.md · linkedin.com/in/genedai</p><!--/email_off-->
       <p class="lead">我做招聘产品。曾在 <span class="ent" data-ent="bosszhipin" tabindex="0" role="button" aria-haspopup="dialog">BOSS直聘</span>和<span class="ent" data-ent="liepin" tabindex="0" role="button" aria-haspopup="dialog">猎聘</span>负责求职者、企业和猎头三端产品，现在联合创办 AI 原生招聘平台 <a href="https://metix.ai" target="_blank" rel="noopener" data-ent="metix">Metix AI</a>。</p>
-      <!--email_off--><p class="hero-actions"><a class="act-primary" href="https://metix.ai" target="_blank" rel="noopener">在招人？试试 Metix AI <span aria-hidden="true">↗</span></a><a href="mailto:hi@genedai.me">发邮件</a><a href="/gene-dai-cv-zh.pdf" download="Gene-Dai-CV-zh.pdf">中文简历（PDF）</a></p><!--/email_off-->
+      <!--email_off--><p class="hero-actions"><a class="act-primary" href="https://metix.ai/?utm_source=genedai.md&amp;utm_medium=referral&amp;utm_campaign=hero-zh" target="_blank" rel="noopener">在招人？试试 Metix AI <span aria-hidden="true">↗</span></a><a href="mailto:hi@genedai.me">发邮件</a><a href="/gene-dai-cv-zh.pdf" download="Gene-Dai-CV-zh.pdf">中文简历（PDF）</a></p><!--/email_off-->
       <div class="hero-badges">
         <span class="badge-group"><span class="badge">用户增长</span>
         <span class="badge">平台产品</span>
@@ -735,7 +737,7 @@
         </a>
         <a href="https://raltic.com" class="md-link" target="_blank" rel="noopener" data-ent="raltic">
           <span class="link-title">Raltic</span><span class="link-url">raltic.com</span>
-          <span class="link-desc">产品团队的协作空间：把任务交给 AI 智能体，审阅结果，审批决策。内测中。<span class="activity" data-repo="Digidai/raltic">活跃 · <time datetime="2026-09-13">2026.09</time></span></span>
+          <span class="link-desc">产品团队的协作空间：把任务交给 AI 智能体，审阅结果，审批决策。<span class="activity">内测中</span></span>
           <span class="link-tag">AI 智能体</span>
         </a>
         <a href="https://venturedex.co" class="md-link" target="_blank" rel="noopener" data-ent="venturedex">
@@ -745,7 +747,7 @@
         </a>
         <a href="https://hireai.genedai.me" class="md-link" target="_blank" rel="noopener" data-ent="hireai">
           <span class="link-title">HireAI Directory</span><span class="link-url">hireai.genedai.me</span>
-          <span class="link-desc">收录 249 款 HR AI 产品，从 1990 年代的招聘管理系统到今天的 AI 智能体，附分析页面和评估清单。<span class="activity" data-repo="Digidai/HireAI">活跃 · <time datetime="2026-10-02">2026.10</time></span></span>
+          <span class="link-desc">收录 249 款 HR AI 产品，从 1990 年代的招聘管理系统到今天的 AI 智能体，附分析页面和评估清单。<span class="activity" data-repo="Digidai/HireAI">更新 · <time datetime="2026-10-02">2026.10</time></span></span>
           <span class="link-tag">目录</span>
         </a>
         <a href="https://mdget.dev" class="md-link" target="_blank" rel="noopener" data-ent="website2markdown">
@@ -785,7 +787,7 @@
       <ul class="md-list asks">
         <li><span class="title">需要简历？</span> <span class="desc">— <a href="/gene-dai-cv-zh.pdf" download="Gene-Dai-CV-zh.pdf">下载中文简历（PDF，一页）</a>，也有<a href="/gene-dai-cv.pdf" download="Gene-Dai-CV.pdf" hreflang="en">英文版</a>。</span></li>
         <li><span class="title">在招人？</span> <span class="desc">— 试试 <a href="https://metix.ai" target="_blank" rel="noopener">Metix AI</a>：定义岗位，见到可以面试的候选人。</span></li>
-        <li><span class="title">在做或在投 HR 科技？</span> <span class="desc">— 发邮件到 <a href="mailto:hi@genedai.me">hi@genedai.me</a>。欢迎 AI 招聘领域的创业者、从业者和投资人。</span></li>
+        <li><span class="title">在做或在投 HR 科技？</span> <span class="desc">— 发邮件到 <!--email_off--><a href="mailto:hi@genedai.me">hi@genedai.me</a><!--/email_off-->。欢迎 AI 招聘领域的创业者、从业者和投资人。</span></li>
         <li><span class="title">在研究 AI 与工作？</span> <span class="desc">— 可以从 genedai.me 的<a href="https://genedai.me/research/" target="_blank" rel="noopener">研究页面</a>开始。</span></li>
       </ul>
       <div class="connect-links">

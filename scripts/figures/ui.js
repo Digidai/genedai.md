@@ -121,6 +121,9 @@ function place() {
   const anchor = current.querySelector('.link-title') || current;
   const a = anchor.getBoundingClientRect();
   let left = Math.min(Math.max(8, a.left - 4), vw - w - 8);
+  // A project row is the whole trigger and its name sits at the left. Where the row is wide enough,
+  // the card docks to its right edge, so the names below stay visible and the pointer can move down them.
+  if (anchor !== current && r.width >= w + 200) left = r.right - w;
   let top = r.bottom + gap;
   if (top + h > vh - 8 && r.top - gap - h > 8) top = r.top - gap - h;
   card.style.left = left + 'px';
