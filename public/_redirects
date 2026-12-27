@@ -3,3 +3,8 @@
 # Common agent conventions for the full-text Markdown version
 /llms-full.txt /genedai.md 200
 /index.md /genedai.md 200
+# Short links to the one-page CV
+/cv /gene-dai-cv.pdf 302
+/resume /gene-dai-cv.pdf 302
+/zh/cv /gene-dai-cv-zh.pdf 302
+/zh/resume /gene-dai-cv-zh.pdf 302

@@ -52,9 +52,12 @@ const cancel = () => clearTimeout(pending);
 // Names with role="button" report whether their card is open.
 const expand = (el, on) => { if (el.getAttribute('role') === 'button') el.setAttribute('aria-expanded', String(on)); };
 
-const darkNow = () => d.documentElement.dataset.theme
+// A browser without light-dark() shows the page in its light colors, so its cards stay light too.
+// (window.CSS: the built cards.js has its own CSS constant, the card stylesheet.)
+const canDark = window.CSS.supports('color', 'light-dark(#000, #fff)');
+const darkNow = () => canDark && (d.documentElement.dataset.theme
   ? d.documentElement.dataset.theme === 'dark'
-  : matchMedia('(prefers-color-scheme: dark)').matches;
+  : matchMedia('(prefers-color-scheme: dark)').matches);
 const esc = (t) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
 const FIGS = {};

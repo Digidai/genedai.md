@@ -217,7 +217,7 @@
   <!-- GEO: LLM discoverability -->
   <link rel="alternate" type="text/plain" href="/llms.txt" title="LLM-friendly content" />
   <link rel="alternate" type="text/markdown" href="/genedai.md" title="This page as Markdown" />
-  <script src="/app.js?v=c4acdce09e" defer></script>
+  <script src="/app.js?v=f1f037c034" defer></script>
 
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="/fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin />
@@ -265,6 +265,12 @@
     }
     :root[data-theme="light"] { color-scheme: light; }
     :root[data-theme="dark"] { color-scheme: dark; }
+    /* Browsers without light-dark() (before Chrome 123, Safari 17.5, Firefox 120) get the light theme,
+       and no theme button. scripts/verify.mjs keeps these values equal to the light side above. */
+    @supports not (color: light-dark(#000, #fff)) {
+      :root, :root[data-theme] { color-scheme: light; --dark: #26251e; --dark-hover: #3a392f; --cream: #f2f1ed; --nav-bg: rgba(242, 241, 237, 0.88); --surface-300: #ebeae5; --surface-400: #e6e5e0; --white: #ffffff; --accent: #bd3f00; --accent-hover: #9e3400; --accent-line: rgba(189, 63, 0, 0.35); --success: #17704f; --text-primary: #26251e; --text-secondary: rgba(38, 37, 30, 0.75); --text-tertiary: rgba(38, 37, 30, 0.68); --border-default: rgba(38, 37, 30, 0.1); --border-medium: rgba(38, 37, 30, 0.2); }
+      .js .nav-btn[data-action="theme"] { display: none; }
+    }
 
     html { scroll-behavior: smooth; }
     body {
@@ -346,8 +352,8 @@
     .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 20px; margin: -8px 0 24px; font-family: var(--font-mono); font-size: 13px; }
     .hero-actions a { color: var(--text-secondary); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
     .hero-actions a:hover { color: var(--accent); }
-    .hero-actions .act-primary { display: inline-flex; align-items: center; gap: 6px; padding: 9px 16px; border-radius: 8px; background: var(--accent); color: light-dark(#fff, #14120b); text-decoration: none; font-weight: 600; }
-    .hero-actions .act-primary:hover { color: light-dark(#fff, #14120b); filter: brightness(1.08); }
+    .hero-actions .act-primary { display: inline-flex; align-items: center; gap: 6px; padding: 9px 16px; border-radius: 8px; background: var(--accent); color: #fff; color: light-dark(#fff, #14120b); text-decoration: none; font-weight: 600; }
+    .hero-actions .act-primary:hover { color: #fff; color: light-dark(#fff, #14120b); filter: brightness(1.08); }
     /* On phones the three don't fit one row: the primary action takes its own, the two links share the next. */
     @media (max-width: 430px) { .hero-actions .act-primary { flex: 1 0 100%; justify-content: center; padding: 11px 16px; } }
     .badge {
@@ -478,8 +484,10 @@
     .connect-links .sep { color: var(--text-tertiary); margin: 0 8px; }
     /* Narrow screens: wrap whole links with a gap, so no dot dangles at a line end. */
     @media (max-width: 600px) {
-      .connect-links { display: flex; flex-wrap: wrap; column-gap: 14px; line-height: 2.2; }
+      .connect-links { display: flex; flex-wrap: wrap; margin-left: -8px; line-height: 2.2; }
       .connect-links .sep { display: none; }
+      /* The padding is the gap between links and makes a one-letter link ("X") wide enough to tap. */
+      .connect-links a { padding: 0 8px; }
     }
     .connect-links a { color: var(--accent); font-weight: 500; }
 

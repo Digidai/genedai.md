@@ -6,7 +6,7 @@
   <title>Page not found — Gene Dai</title>
   <meta name="robots" content="noindex" />
   <script>try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
-  <script src="/app.js?v=c4acdce09e" defer></script>
+  <script src="/app.js?v=f1f037c034" defer></script>
   <style>
     :root {
       color-scheme: light dark;
@@ -25,6 +25,10 @@
     }
     :root[data-theme="light"] { color-scheme: light; }
     :root[data-theme="dark"] { color-scheme: dark; }
+    /* Browsers without light-dark() get the light theme (same fallback as index.html). */
+    @supports not (color: light-dark(#000, #fff)) {
+      :root, :root[data-theme] { color-scheme: light; --bg: #f2f1ed; --surface: #ebeae5; --white: #ffffff; --text-primary: #26251e; --text-secondary: rgba(38, 37, 30, 0.75); --text-tertiary: rgba(38, 37, 30, 0.68); --border-default: rgba(38, 37, 30, 0.1); --border-medium: rgba(38, 37, 30, 0.2); --accent: #bd3f00; }
+    }
     body {
       font-family: var(--font-sans);
       background: var(--bg); color: var(--text-primary);

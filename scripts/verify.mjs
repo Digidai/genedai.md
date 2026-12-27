@@ -198,6 +198,16 @@ for (const f of ['app.js', 'cards.js']) {
   if (r.status !== 0) fail(`public/${f} has a syntax error:\n${r.stderr.split('\n').slice(0, 5).join('\n')}`);
 }
 
+// 22. The colors for browsers without light-dark() equal the light side of every light-dark() variable
+for (const f of ['index.html', '404.html']) {
+  const css = readPub(f);
+  const fallback = css.match(/@supports not \(color: light-dark\(#000, #fff\)\) \{\s*:root, :root\[data-theme\] \{([^}]*)\}/)?.[1];
+  if (!fallback) { fail(`public/${f}: no fallback block for browsers without light-dark()`); continue; }
+  for (const [, name, light] of css.matchAll(/^\s*(--[\w-]+): light-dark\(((?:[^,(]|\([^)]*\))+),/gm)) {
+    if (!fallback.includes(`${name}: ${light.trim()};`)) fail(`public/${f}: fallback for ${name} is not ${light.trim()}`);
+  }
+}
+
 // Report
 if (warns.length) {
   console.warn('Warnings:');

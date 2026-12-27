@@ -40,6 +40,8 @@
   // The inline <head> script applies a saved choice before first paint.
   // States: system (no data-theme, follows the OS), light, dark. A toggle picks the opposite of
   // what is showing and remembers it. The theme button reports dark mode as pressed.
+  // A browser without light-dark() gets the light colors only (see the @supports block in index.html): no theme command.
+  const canDark = CSS.supports('color', 'light-dark(#000, #fff)');
   const systemDark = matchMedia('(prefers-color-scheme: dark)');
   const darkNow = () => root.dataset.theme ? root.dataset.theme === 'dark' : systemDark.matches;
   const themeButtons = d.querySelectorAll('[data-action="theme"]');
@@ -162,7 +164,7 @@
     { label: t('Send an email', '发送邮件'), hint: 'mailto', keywords: 'contact 联系', run: () => { location.href = 'mailto:hi@genedai.me'; } },
     { label: t('中文版', 'English version'), hint: t('/zh/', '/'), keywords: 'language chinese english zh en 语言', run: () => { location.href = t('/zh/', '/'); } },
     { label: t('Go to homepage', '回到首页'), hint: t('/', '/zh/'), keywords: 'home cd 首页', run: () => { location.href = t('/', '/zh/'); } },
-    { label: t('Toggle dark mode', '切换深色模式'), hint: 'theme', keywords: 'light dark color 主题', run: toggleTheme },
+    ...(canDark ? [{ label: t('Toggle dark mode', '切换深色模式'), hint: 'theme', keywords: 'light dark color 主题', run: toggleTheme }] : []),
     ...(article && !zh ? [{ label: 'Toggle Markdown source view', hint: '?view=source', keywords: 'raw md code', run: () => setSource(!sourceOn()) }] : []),
     { label: t('Open raw genedai.md', '打开 genedai.md（英文 Markdown）'), hint: '/genedai.md', keywords: 'markdown download', run: () => open('/genedai.md') },
     { label: t('Open llms.txt', '打开 llms.txt'), hint: '/llms.txt', keywords: 'ai agents llm', run: () => open('/llms.txt') },
@@ -261,7 +263,7 @@
   let cardsLoad = null;
   const setCards = (s) => { root.dataset.cards = s; };
   setCards('idle');
-  const loadCards = () => (cardsLoad ||= (setCards('loading'), import('/cards.js?v=b6f22d642c').then(
+  const loadCards = () => (cardsLoad ||= (setCards('loading'), import('/cards.js?v=42d85ba5bd').then(
     (m) => { setCards('ready'); return m; },
     (err) => { setCards('failed'); console.warn('Hover cards unavailable:', err); return null; })));
   const wake = (e) => {
