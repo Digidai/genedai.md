@@ -6,14 +6,16 @@
 # Needs the local server: npx wrangler pages dev public --port 8788
 set -e
 cd "$(dirname "$0")/.."
-for pair in "/ gene-dai-cv.pdf" "/zh/ gene-dai-cv-zh.pdf"; do
-  set -- $pair
+# print_cv <page path> <file> <PDF title> <PDF author>
+print_cv() {
   url="http://localhost:8788$1?cv=$(date +%s)"
   agent-browser open "$url"
   # Not `agent-browser pdf`: it ignores the page's paper size (the Chinese CV is A4).
-  node scripts/print-pdf.mjs "$url" "public/$2"
+  node scripts/print-pdf.mjs "$url" "public/$2" "$3" "$4"
   pages=$(pdfinfo "public/$2" | awk '/^Pages:/ {print $2}')
   [ "$pages" = 1 ] || { echo "$2 is $pages pages, expected 1" >&2; exit 1; }
   echo "wrote public/$2 (1 page)"
-done
+}
+print_cv /    gene-dai-cv.pdf    "Gene Dai — CV"        "Gene Dai"
+print_cv /zh/ gene-dai-cv-zh.pdf "戴金乘 Gene Dai — 简历" "戴金乘 (Gene Dai)"
 node scripts/cv-source.mjs

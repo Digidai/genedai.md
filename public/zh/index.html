@@ -51,6 +51,7 @@
     "@context": "https://schema.org",
     "@type": "Organization",
     "name": "Metix AI",
+    "alternateName": "OpenJobs AI",
     "url": "https://metix.ai",
     "description": "Metix 是 AI 原生招聘平台：定义岗位，24 小时内见到可以面试的候选人，只为值得见的人付费。",
     "foundingDate": "2025",
@@ -132,7 +133,7 @@
   <!-- GEO: LLM discoverability -->
   <link rel="alternate" type="text/plain" href="/llms.txt" title="LLM-friendly content" />
   <link rel="alternate" type="text/markdown" href="/genedai.md" title="This page as Markdown" />
-  <script src="/app.js?v=f1f037c034" defer></script>
+  <script src="/app.js?v=6ae3f2f04c" defer></script>
 
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="/fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin />
@@ -187,7 +188,8 @@
       .js .nav-btn[data-action="theme"] { display: none; }
     }
 
-    html { scroll-behavior: smooth; }
+    /* Anchor jumps and keyboard focus land below the sticky header (52px tall). */
+    html { scroll-behavior: smooth; scroll-padding-top: 52px; }
     body {
       font-family: var(--font-sans);
       background: var(--cream);
@@ -199,8 +201,9 @@
     a:hover { color: var(--accent-hover); }
 
     /* ── Nav: file path bar ─────────────────────────── */
+    /* The header is the sticky box: nav is its only child, so nav itself would have no room to stick in. */
+    header { position: sticky; top: 0; z-index: 100; }
     nav {
-      position: sticky; top: 0; z-index: 100;
       display: flex; align-items: center; justify-content: space-between;
       padding: 10px 32px;
       background: var(--nav-bg);

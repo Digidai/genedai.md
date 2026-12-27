@@ -68,7 +68,7 @@ export default {
   },
   beihang: {
     name: "Beihang University", meta: "Beijing", kind: "Education",
-    desc: "Beijing University of Aeronautics and Astronautics. Gene studied Computer Software Engineering.",
+    desc: "Beijing University of Aeronautics and Astronautics. Gene earned an M.Eng. in Computer Software Engineering.",
     links: [["buaa.edu.cn", "https://www.buaa.edu.cn"]],
     hint: "Thrust stand",
     steps: ["Idle", "Thrust"],

@@ -263,7 +263,7 @@
   let cardsLoad = null;
   const setCards = (s) => { root.dataset.cards = s; };
   setCards('idle');
-  const loadCards = () => (cardsLoad ||= (setCards('loading'), import('/cards.js?v=42d85ba5bd').then(
+  const loadCards = () => (cardsLoad ||= (setCards('loading'), import('/cards.js?v=7d042d44b9').then(
     (m) => { setCards('ready'); return m; },
     (err) => { setCards('failed'); console.warn('Hover cards unavailable:', err); return null; })));
   const wake = (e) => {

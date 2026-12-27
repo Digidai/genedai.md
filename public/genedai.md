@@ -14,7 +14,7 @@ I build hiring products. I led products for candidates, employers, and headhunte
 
 ## About
 
-Gene Dai is a product builder and Co-Founder & CPO of Metix AI, which reached [#1 on Product Hunt](https://www.producthunt.com/products/openjobs-ai). He previously held senior product leadership roles at BOSS Zhipin (BZ/2076.HK), China's leading mobile recruiting platform, Liepin (6100.HK), Zuoyebang, and Zhidemai Tech (300785.SZ), spanning recruiting, education, and e-commerce. He writes on AI and HRTech across Medium, Substack, and his personal blog, and maintains 160+ open-source repositories on GitHub.
+Gene Dai is a product builder and Co-Founder & CPO of Metix AI, which reached [#1 on Product Hunt](https://www.producthunt.com/products/openjobs-ai). He previously held senior product leadership roles at BOSS Zhipin (BZ/2076.HK, China's leading mobile recruiting platform), Liepin (6100.HK), Zuoyebang, and Zhidemai Tech (300785.SZ), spanning recruiting, education, and e-commerce. He writes on AI and HRTech across Medium, Substack, and his personal blog, and maintains 160+ open-source repositories on GitHub.
 
 **How I think about products**
 
@@ -36,7 +36,7 @@ Over a decade building hiring, education, and e-commerce products.
 - **Head of Product (also led Kanzhun.com)**, BOSS Zhipin (BZ/2076.HK) (2018 – 2020): China's leading mobile recruiting platform
 - **Senior Product Manager**, Dora Tech (2017 – 2018): Self-service shared printing (Sequoia Capital China backed)
 - **Co-founder & Chief Product Officer**, Feel (2014 – 2017): Health & fitness app (ZhenFund backed)
-- **Beihang University** (2013): Computer Software Engineering
+- **Beihang University** (2013): M.Eng., Computer Software Engineering
 
 ## Projects
 

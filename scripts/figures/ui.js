@@ -124,6 +124,8 @@ function place() {
   st.style.height = '';
   const r = current.getBoundingClientRect();
   const w = card.offsetWidth, gap = 8, vw = innerWidth, vh = innerHeight;
+  // The card keeps clear of the sticky header as it does of the window edges.
+  const edge = Math.max(0, d.querySelector('header')?.getBoundingClientRect().bottom || 0) + 8;
   let h = card.offsetHeight;
   const anchor = current.querySelector('.link-title') || current;
   const a = anchor.getBoundingClientRect();
@@ -134,13 +136,13 @@ function place() {
   let top = r.bottom + gap;
   if (top + h > vh - 8) {
     const above = r.top - gap - h;
-    if (above > 8) top = above;
+    if (above > edge) top = above;
     // A short window has room neither below nor above, and a mouse reader's page can't be scrolled
     // under the pointer (open() scrolls for touch). The card stays whole and off its trigger, where a
     // click must still reach the link: beside a Journey name where there is room, otherwise on the
     // roomier side with a shorter figure. Only when the figure would get too small does it overlap.
     else if (finePointer.matches) {
-      const below = vh - 8 - top, over = r.top - gap - 8, room = Math.max(below, over);
+      const below = vh - 8 - top, over = r.top - gap - edge, room = Math.max(below, over);
       const figure = st.offsetHeight - (h - room);
       if (anchor === current && a.right + gap + w <= vw - 8) {
         left = a.right + gap;
@@ -152,7 +154,7 @@ function place() {
     }
   }
   card.style.left = left + 'px';
-  card.style.top = Math.max(8, top) + 'px';
+  card.style.top = Math.max(edge, top) + 'px';
 }
 
 function loop(now) {

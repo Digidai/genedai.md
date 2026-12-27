@@ -50,6 +50,7 @@
     "@context": "https://schema.org",
     "@type": "Organization",
     "name": "Metix AI",
+    "alternateName": "OpenJobs AI",
     "url": "https://metix.ai",
     "description": "Metix is an AI-native hiring platform. You define the role; Metix brings you interview-ready candidates within 24 hours, and you only pay for the ones worth meeting.",
     "foundingDate": "2025",
@@ -217,7 +218,7 @@
   <!-- GEO: LLM discoverability -->
   <link rel="alternate" type="text/plain" href="/llms.txt" title="LLM-friendly content" />
   <link rel="alternate" type="text/markdown" href="/genedai.md" title="This page as Markdown" />
-  <script src="/app.js?v=f1f037c034" defer></script>
+  <script src="/app.js?v=6ae3f2f04c" defer></script>
 
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="/fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin />
@@ -272,7 +273,8 @@
       .js .nav-btn[data-action="theme"] { display: none; }
     }
 
-    html { scroll-behavior: smooth; }
+    /* Anchor jumps and keyboard focus land below the sticky header (52px tall). */
+    html { scroll-behavior: smooth; scroll-padding-top: 52px; }
     body {
       font-family: var(--font-sans);
       background: var(--cream);
@@ -284,8 +286,9 @@
     a:hover { color: var(--accent-hover); }
 
     /* ── Nav: file path bar ─────────────────────────── */
+    /* The header is the sticky box: nav is its only child, so nav itself would have no room to stick in. */
+    header { position: sticky; top: 0; z-index: 100; }
     nav {
-      position: sticky; top: 0; z-index: 100;
       display: flex; align-items: center; justify-content: space-between;
       padding: 10px 32px;
       background: var(--nav-bg);
@@ -753,7 +756,7 @@
     <!-- ── About ──────────────────────────────────── -->
     <section class="section" id="about">
       <h2 class="md-h2">About</h2>
-      <p>Gene Dai is a product builder and <span class="nowrap">Co-Founder</span> &amp; CPO of Metix AI, which reached <a href="https://www.producthunt.com/products/openjobs-ai" target="_blank" rel="noopener">#1 on Product Hunt</a>. He previously held senior product leadership roles at BOSS Zhipin (BZ/2076.HK), China's leading mobile recruiting platform, Liepin (6100.HK), Zuoyebang, and Zhidemai Tech (300785.SZ), spanning recruiting, education, and <span class="nowrap">e-commerce</span>. He writes on AI and HRTech across Medium, Substack, and his personal blog, and maintains 160+ open-source repositories on GitHub.</p>
+      <p>Gene Dai is a product builder and <span class="nowrap">Co-Founder</span> &amp; CPO of Metix AI, which reached <a href="https://www.producthunt.com/products/openjobs-ai" target="_blank" rel="noopener">#1 on Product Hunt</a>. He previously held senior product leadership roles at BOSS Zhipin (BZ/2076.HK, China's leading mobile recruiting platform), Liepin (6100.HK), Zuoyebang, and Zhidemai Tech (300785.SZ), spanning recruiting, education, and <span class="nowrap">e-commerce</span>. He writes on AI and HRTech across Medium, Substack, and his personal blog, and maintains 160+ open-source repositories on GitHub.</p>
       <figure class="viewpoint">
         <figcaption>How I think about products</figcaption>
         <blockquote><p>Conversation is an interaction model with stronger feedback than anything before it. So when the work is getting a task done efficiently, two things become critical: the purpose, and the experience of the flow toward the goal.</p></blockquote>
@@ -809,7 +812,7 @@
         </li>
         <li>
           <span class="title"><span class="ent" data-ent="beihang" tabindex="0" role="button" aria-haspopup="dialog">Beihang University</span></span><br>
-          <span class="desc">Computer Software Engineering</span>
+          <span class="desc">M.Eng., Computer Software Engineering</span>
           <span class="meta">2013 · Education</span>
         </li>
       </ul>
