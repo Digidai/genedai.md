@@ -84,7 +84,7 @@ const CARD_CSS = `
 .ent-card[data-theme="light"]{--anatomy-card:#fbfaf7;--anatomy-paper:#fbfaf7}
 .ent-card[data-theme="dark"]{--anatomy-card:#201f1a;--anatomy-paper:#201f1a;--anatomy-face:#29281f;--anatomy-top:#2a2922;--anatomy-shade-0:#1a1914;--anatomy-shade-1:#1d1c17;--anatomy-shade-2:#21201a;--anatomy-shade-3:#25241d;--anatomy-lit-top:#34332b;--anatomy-lit-shade:#2b2a23;--anatomy-halo:#0a0a08}
 .ent-plate{position:relative;padding:22px 8px 18px;border-bottom:1px solid var(--border-default)}
-.ent-stage{aspect-ratio:320/184}
+.ent-stage{aspect-ratio:320/184;margin:0 auto}
 .ent-corner{position:absolute;font:10px/1 var(--font-mono);letter-spacing:.06em;color:var(--text-tertiary);white-space:nowrap}
 .ent-corner[data-c="fig"]{top:9px;left:12px}
 .ent-corner[data-c="kind"]{top:9px;right:12px;text-transform:uppercase;letter-spacing:.1em}

@@ -37,6 +37,7 @@ let fig = null, frame = 0;  // the open card's figure and its frame loop
 //   still  reduced motion: no tour; every input jumps straight to its pose
 // #ent-card .ent-stage is a slider: aria-valuenow is the step, aria-valuetext its name.
 const IDLE = 3600, LEAVE = 1200;
+const MIN_FIGURE = 72;  // px: the shortest the figure is drawn when a short window squeezes the card
 let u = 0, target = 0, posed = NaN, last = 0, resumeAt = 0, stepIdx = -1, labels = [];
 let drag = null, clickX = null, noClick = false;
 // Until the reader first steps or scrubs a figure, a small label on it says how; then it is gone for the visit.
@@ -116,8 +117,11 @@ function scrubTo(clientX) {
 
 function place() {
   if (!current) return;
+  const st = stage();
+  st.style.height = '';
   const r = current.getBoundingClientRect();
-  const w = card.offsetWidth, h = card.offsetHeight, gap = 8, vw = innerWidth, vh = innerHeight;
+  const w = card.offsetWidth, gap = 8, vw = innerWidth, vh = innerHeight;
+  let h = card.offsetHeight;
   const anchor = current.querySelector('.link-title') || current;
   const a = anchor.getBoundingClientRect();
   let left = Math.min(Math.max(8, a.left - 4), vw - w - 8);
@@ -129,13 +133,19 @@ function place() {
     const above = r.top - gap - h;
     if (above > 8) top = above;
     // A short window has room neither below nor above, and a mouse reader's page can't be scrolled
-    // under the pointer (open() scrolls for touch). The card stays whole instead: beside a Journey
-    // name where there is room, otherwise moved over the trigger by the few pixels it lacks.
+    // under the pointer (open() scrolls for touch). The card stays whole and off its trigger, where a
+    // click must still reach the link: beside a Journey name where there is room, otherwise on the
+    // roomier side with a shorter figure. Only when the figure would get too small does it overlap.
     else if (finePointer.matches) {
-      const beside = anchor === current && a.right + gap + w <= vw - 8;
-      if (beside) left = a.right + gap;
-      top = beside ? r.top + r.height / 2 - h / 2 : vh - 8 - top - h > above - 8 ? top : above;
-      top = Math.min(top, vh - 8 - h);
+      const below = vh - 8 - top, over = r.top - gap - 8, room = Math.max(below, over);
+      const figure = st.offsetHeight - (h - room);
+      if (anchor === current && a.right + gap + w <= vw - 8) {
+        left = a.right + gap;
+        top = Math.min(r.top + r.height / 2 - h / 2, vh - 8 - h);
+      } else if (figure >= MIN_FIGURE) {
+        st.style.height = figure + 'px';
+        if (over > below) top = r.top - gap - room;
+      } else top = Math.min(below > over ? top : above, vh - 8 - h);
     }
   }
   card.style.left = left + 'px';
@@ -194,7 +204,8 @@ function open(el) {
     u = target = still.matches ? f.still : 0;
     posed = NaN; stepIdx = -1; drag = null; clickX = null; resumeAt = 0;
     play(still.matches ? 'still' : 'tour');
-    if (!taught) st.insertAdjacentHTML('afterend', `<span class="ent-teach" aria-hidden="true">${esc(teachText())}</span>`);
+    // A squeezed figure has no room for the label.
+    if (!taught && st.offsetHeight >= 120) st.insertAdjacentHTML('afterend', `<span class="ent-teach" aria-hidden="true">${esc(teachText())}</span>`);
     show();
     if (!still.matches && !frame) { last = performance.now(); frame = requestAnimationFrame(loop); }
   });

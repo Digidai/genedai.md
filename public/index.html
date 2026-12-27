@@ -217,15 +217,25 @@
   <!-- GEO: LLM discoverability -->
   <link rel="alternate" type="text/plain" href="/llms.txt" title="LLM-friendly content" />
   <link rel="alternate" type="text/markdown" href="/genedai.md" title="This page as Markdown" />
-  <script src="/app.js?v=497f7e875d" defer></script>
+  <script src="/app.js?v=c4acdce09e" defer></script>
 
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="/fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin />
   <style>
-    @font-face { font-family: 'Inter'; font-style: normal; font-weight: 300 600; font-display: optional; src: url(/fonts/inter.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
-    @font-face { font-family: 'JetBrains Mono'; font-style: normal; font-weight: 400 500; font-display: optional; src: url(/fonts/jetbrains-mono.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
-    @font-face { font-family: 'Source Serif 4'; font-style: italic; font-weight: 400; font-display: optional; src: url(/fonts/source-serif-4-italic.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
-    @font-face { font-family: 'Source Serif 4'; font-style: normal; font-weight: 400 600; font-display: optional; src: url(/fonts/source-serif-4.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+    @font-face { font-family: 'Inter'; font-style: normal; font-weight: 300 600; font-display: swap; src: url(/fonts/inter.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+    @font-face { font-family: 'JetBrains Mono'; font-style: normal; font-weight: 400 500; font-display: swap; src: url(/fonts/jetbrains-mono.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+    @font-face { font-family: 'Source Serif 4'; font-style: italic; font-weight: 400; font-display: swap; src: url(/fonts/source-serif-4-italic.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+    @font-face { font-family: 'Source Serif 4'; font-style: normal; font-weight: 400 600; font-display: swap; src: url(/fonts/source-serif-4.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+    /* Until a web font arrives (font-display: swap), text shows in a system font resized to the web
+       font's width and line metrics, so the swap moves almost nothing. Widths were measured on the page's own text. */
+    @font-face { font-family: 'Inter Fallback'; font-weight: 300; src: local('Arial'), local('ArialMT'); size-adjust: 104.36%; ascent-override: 92.85%; descent-override: 23.09%; line-gap-override: 0%; }
+    @font-face { font-family: 'Inter Fallback'; font-weight: 400; src: local('Arial'), local('ArialMT'); size-adjust: 106.17%; ascent-override: 91.27%; descent-override: 22.70%; line-gap-override: 0%; }
+    @font-face { font-family: 'Inter Fallback'; font-weight: 500; src: local('Arial'), local('ArialMT'); size-adjust: 107.20%; ascent-override: 90.39%; descent-override: 22.48%; line-gap-override: 0%; }
+    @font-face { font-family: 'Inter Fallback'; font-weight: 600 700; src: local('Arial Bold'), local('Arial-BoldMT'); size-adjust: 101.26%; ascent-override: 95.69%; descent-override: 23.80%; line-gap-override: 0%; }
+    @font-face { font-family: 'Source Serif 4 Fallback'; font-weight: 400; src: local('Georgia'); size-adjust: 105.89%; ascent-override: 97.84%; descent-override: 31.64%; line-gap-override: 0%; }
+    @font-face { font-family: 'Source Serif 4 Fallback'; font-style: italic; font-weight: 400; src: local('Georgia Italic'), local('Georgia-Italic'); size-adjust: 96.43%; ascent-override: 107.44%; descent-override: 34.74%; line-gap-override: 0%; }
+    @font-face { font-family: 'JetBrains Mono Fallback'; font-weight: 400 500; src: local('Menlo'), local('Menlo Regular'), local('Menlo-Regular'); size-adjust: 99.66%; ascent-override: 102.35%; descent-override: 30.10%; line-gap-override: 0%; }
+    @font-face { font-family: 'JetBrains Mono Fallback Win'; font-weight: 400 500; src: local('Consolas'); size-adjust: 109.13%; ascent-override: 93.47%; descent-override: 27.49%; line-gap-override: 0%; }
 
     *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
 
@@ -249,9 +259,9 @@
       --border-medium: light-dark(rgba(38, 37, 30, 0.2), rgba(236, 235, 229, 0.22));
       --shadow-card: rgba(0,0,0,0.14) 0px 28px 70px 0px, rgba(0,0,0,0.1) 0px 14px 32px 0px, rgba(38,37,30,0.1) 0px 0px 0px 1px;
       --shadow-ambient: rgba(0,0,0,0.02) 0px 0px 16px 0px, rgba(0,0,0,0.008) 0px 0px 8px 0px;
-      --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
-      --font-serif: 'Source Serif 4', Georgia, serif;
-      --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+      --font-sans: 'Inter', 'Inter Fallback', system-ui, -apple-system, sans-serif;
+      --font-serif: 'Source Serif 4', 'Source Serif 4 Fallback', Georgia, serif;
+      --font-mono: 'JetBrains Mono', 'JetBrains Mono Fallback', 'JetBrains Mono Fallback Win', ui-monospace, SFMono-Regular, Menlo, monospace;
     }
     :root[data-theme="light"] { color-scheme: light; }
     :root[data-theme="dark"] { color-scheme: dark; }
@@ -721,7 +731,7 @@
       </div>
       <h1 class="md-h1">Gene Dai</h1>
       <!--email_off--><p class="print-contact">hi@genedai.me · genedai.md · linkedin.com/in/genedai</p><!--/email_off-->
-      <p class="lead">I build hiring products. I led products for candidates, employers, and headhunters at <span class="ent" data-ent="bosszhipin" tabindex="0" role="button" aria-haspopup="dialog">BOSS Zhipin</span> and <span class="ent" data-ent="liepin" tabindex="0" role="button" aria-haspopup="dialog">Liepin</span>, and now co-found <a href="https://metix.ai" target="_blank" rel="noopener" data-ent="metix">Metix AI</a>, an <em>AI-native hiring platform</em>.</p>
+      <p class="lead">I build hiring products. I led products for candidates, employers, and headhunters at <span class="ent" data-ent="bosszhipin" tabindex="0" role="button" aria-haspopup="dialog">BOSS Zhipin</span> and <span class="ent" data-ent="liepin" tabindex="0" role="button" aria-haspopup="dialog">Liepin</span>, and now co-found <a href="https://metix.ai" target="_blank" rel="noopener" data-ent="metix">Metix AI</a>, an <em><span class="nowrap">AI-native</span> hiring platform</em>.</p>
       <!--email_off--><p class="hero-actions"><a class="act-primary" href="https://metix.ai/?utm_source=genedai.md&amp;utm_medium=referral&amp;utm_campaign=hero" target="_blank" rel="noopener">Hiring? Try Metix AI <span aria-hidden="true">↗</span></a><a href="mailto:hi@genedai.me">Email me</a><a href="/gene-dai-cv.pdf" download="Gene-Dai-CV.pdf">CV (PDF)</a></p><!--/email_off-->
       <div class="hero-badges">
         <span class="badge-group"><span class="badge">User Growth</span>
@@ -750,7 +760,7 @@
     <section class="section" id="journey">
       <h2 class="md-h2">Journey</h2>
       <p>Over a decade building hiring, education, and <span class="nowrap">e-commerce</span> products.</p>
-      <p class="ent-hint"><span class="hint-hover">Hover a company to see what it does; move across its picture to step through it.</span><span class="hint-tap">Tap a company to see what it does; tap its picture to step through it.</span></p>
+      <p class="ent-hint"><span class="hint-hover" data-nosnippet>Hover a company to see what it does; move across its picture to step through it.</span><span class="hint-tap" data-nosnippet>Tap a company to see what it does; tap its picture to step through it.</span></p>
       <ul class="md-list git-log">
         <li>
           <span class="title">Co-Founder &amp; CPO</span><span class="current-tag">current</span><br>
@@ -799,7 +809,7 @@
     <section class="section" id="projects">
       <h2 class="md-h2">Projects</h2>
       <p>Products, tools, and resources — mostly at the intersection of AI and hiring.</p>
-      <p class="ent-hint"><span class="hint-hover">Hover a project for a quick look; click to visit.</span><span class="hint-tap">Tap a project for a quick look; tap again to visit.</span></p>
+      <p class="ent-hint"><span class="hint-hover" data-nosnippet>Hover a project for a quick look; click to visit.</span><span class="hint-tap" data-nosnippet>Tap a project for a quick look; tap again to visit.</span></p>
       <div class="md-links">
         <a href="https://metix.ai" class="md-link featured" target="_blank" rel="noopener" data-ent="metix">
           <span class="link-title">Metix</span><span class="link-url">metix.ai</span>
