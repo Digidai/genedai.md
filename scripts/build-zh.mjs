@@ -161,6 +161,8 @@ const ZH_CSS = `
     .print-short { white-space: nowrap; }
     /* Short Chinese links such as 英文版 stay whole. */
     .desc a { white-space: nowrap; }
+    /* Chinese characters need more pixels than Latin capitals: no label below 12px. */
+    .current-tag, .md-link .link-tag, .activity { font-size: 12px; }
     /* The Chinese CV prints on A4, the paper its readers use. A4 is 6 mm narrower than Letter,
        so narrower side margins keep the text column, and its line breaks, the same. */
     @page { size: A4; margin: 11mm; }
