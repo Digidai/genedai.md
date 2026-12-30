@@ -5,7 +5,7 @@ role: Co-Founder & CPO @ Metix AI
 now: Building HR tools and AI agents for hiring, at Metix AI and in the open
 email: hi@genedai.me
 zh: https://genedai.md/zh/
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
 # Gene Dai
@@ -61,11 +61,11 @@ Start here:
 Latest:
 
 <!-- writing:start -->
+- 2026-12-30 [Nvidia Takes 14.04% of L&T's AI Compute Venture](https://genedai.me/2026/12/30/nvidia-ltn-compute-chennai-ai-capacity/)
 - 2026-12-29 [SAP's Pigment Bid Tests the Line Between Planning and Hiring](https://genedai.me/2026/12/29/sap-pigment-headcount-plan-job-requisition/)
+- 2026-12-29 [Zhu Xing Takes Robbyant's Shared Robot Brain to the Warehouse](https://genedai.me/2026/12/29/zhu-xing-robbyant-warehouse-transfer/)
 - 2026-12-28 [a.s.r. Plans 15% Fewer FTEs and €250 Million for AI and Tech](https://genedai.me/2026/12/28/asr-ai-technology-workforce-15-percent-target/)
 - 2026-12-28 [Justin Kim's HBM4E Production Starts Before the Customer Verdict](https://genedai.me/2026/12/28/justin-kim-hbm4e-qualification-supply/)
-- 2026-12-27 [EU Quality Jobs Bill Would Keep Firings in Human Hands](https://genedai.me/2026/12/27/eu-quality-jobs-bill-algorithmic-firings/)
-- 2026-12-27 [Hjalmar Wijk's Anthropic Audit Tested Who Watches the Agents](https://genedai.me/2026/12/27/hjalmar-wijk-anthropic-agent-control-audit/)
 <!-- writing:end -->
 
 Read on:
