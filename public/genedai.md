@@ -5,7 +5,7 @@ role: Co-Founder & CPO @ Metix AI
 now: Building HR tools and AI agents for hiring, at Metix AI and in the open
 email: hi@genedai.me
 zh: https://genedai.md/zh/
-updated: 2027-01-01
+updated: 2027-01-02
 ---
 
 # Gene Dai
@@ -61,11 +61,11 @@ Start here:
 Latest:
 
 <!-- writing:start -->
+- 2027-01-02 [California Adds AI Displacement to Mass Layoff Notices](https://genedai.me/2027/01/02/california-warn-ai-layoff-notice-sb-951/)
+- 2027-01-01 [James Peng Extends Pony.ai's Robotaxi Partnership to Berlin](https://genedai.me/2027/01/01/james-peng-ponyai-berlin-robotaxi-test/)
 - 2027-01-01 [Sakana and NII Plan a 2027 Fugu Trial for Researchers](https://genedai.me/2027/01/01/sakana-fugu-llm-jp-research-trial/)
 - 2026-12-31 [Coforge Adds 20-Plus AI Agents to the Design Workflow](https://genedai.me/2026/12/31/coforge-cxnova-ai-design-agent-review/)
 - 2026-12-30 [Frank Pallone Asks AI Labs to Report What They Find](https://genedai.me/2026/12/30/frank-pallone-ai-incident-reporting-hearing/)
-- 2026-12-30 [Nvidia Takes 14.04% of L&T's AI Compute Venture](https://genedai.me/2026/12/30/nvidia-ltn-compute-chennai-ai-capacity/)
-- 2026-12-29 [SAP's Pigment Bid Tests the Line Between Planning and Hiring](https://genedai.me/2026/12/29/sap-pigment-headcount-plan-job-requisition/)
 <!-- writing:end -->
 
 Read on:
